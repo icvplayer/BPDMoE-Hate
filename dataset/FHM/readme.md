@@ -5,3 +5,5 @@ intent_train.xlsx
 intent_val.xlsx
 
 intent_test.xlsx
+
+Then create an "Images" folder to store the images of the dataset.
