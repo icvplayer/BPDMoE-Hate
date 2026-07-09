@@ -1,4 +1,4 @@
-# The Code of This Paper
+# The Code of our paper: Beyond Single-View Detection: A Dual-Space Reasoning Framework for Interpretable Harmful Meme Understanding
 
 ### 1 Prepare Data
 
@@ -25,3 +25,24 @@ python train_with_lightning_seed.py
 To obtain the data of the viewpoints we generated, please visit：
 
 https://jsj.top/f/SgJswT
+
+### 5 cite our paper
+
+```note
+@inproceedings{DBLP:conf/acl/HouTWZLZGZ26,
+  author       = {Wenqing Hou and
+                  Hongkui Tu and
+                  Ye Wang and
+                  Yue Zhang and
+                  Yuying Liu and
+                  Dong Zhu and
+                  Liqun Gao and
+                  Bin Zhou},
+  title        = {Beyond Single-View Detection: {A} Dual-Space Reasoning Framework for
+                  Interpretable Harmful Meme Understanding},
+  booktitle    = {{ACL} {(1)}},
+  pages        = {10526--10544},
+  publisher    = {Association for Computational Linguistics},
+  year         = {2026}
+}
+```
